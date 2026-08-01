@@ -1,0 +1,15 @@
+{
+  "id": "game_speed_toggle",
+  "name": "Game Speed Toggle",
+  "version": "1.0.0",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "category": "QOL",
+  "priority": 100,
+  "dependencies": [],
+  "optional_dependencies": [],
+  "conflicts": [],
+  "permissions": ["engine_internals"],
+  "description": "Cycle game speed between 1X, 2X, 4X and 10X with the 9 key (keyboard) or SELECT + LEFT BUMPER (gamepad)."
+}

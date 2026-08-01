@@ -1,0 +1,21 @@
+-- Sharing metadata.  Read by tooling and the manager detail pane; never by
+-- the loader's merge.
+return {
+  summary = "Cycle game speed 1X/2X/4X/10X with the 9 key or SELECT + LEFT BUMPER.",
+  author = "Shane",
+  tags = { "quality-of-life", "speed", "input" },
+  differences = {
+    changed = {
+      "game speed now cycles through 1X/2X/4X/10X with the 9 key or SELECT + LEFT BUMPER, instead of only being reachable through the OPTIONS menu",
+    },
+    added = {
+      "a brief on-screen box showing the new speed after a toggle",
+    },
+    known = {
+      "link play stays locked at 1X (engine rule, unaffected by the toggle)",
+      "the gamepad combo reads the standard SDL select (back) and left shoulder buttons; a custom controller rebinding that moves SELECT to another button does not move the combo",
+    },
+  },
+  credits = {},
+  compat = { engine = ">=0.1.53 <2.0.0", modApi = 2 },
+}
